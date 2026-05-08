@@ -1,0 +1,29 @@
+2026-05-08 10:06:01 INFO Health check passed
+2026-05-08 10:06:15 WARNING CPU usage above 85%
+2026-05-08 10:06:30 ERROR Failed to connect to Redis cache
+2026-05-08 10:06:45 INFO Retry attempt initiated
+2026-05-08 10:07:02 INFO Cache connection restored
+2026-05-08 10:07:20 WARNING Disk space below 20%
+2026-05-08 10:07:35 ERROR File write failed due to insufficient space
+2026-05-08 10:07:50 CRITICAL System entering read-only mode
+2026-05-08 10:08:10 INFO Network interface eth0 up
+2026-05-08 10:08:25 ERROR Packet drop detected on eth0
+2026-05-08 10:08:40 WARNING High latency detected (250ms)
+2026-05-08 10:09:05 INFO API request received /login
+2026-05-08 10:09:07 ERROR Authentication service timeout
+2026-05-08 10:09:10 INFO Retrying authentication
+2026-05-08 10:09:15 INFO Authentication successful
+2026-05-08 10:09:30 WARNING Multiple failed login attempts detected
+2026-05-08 10:09:45 CRITICAL Possible brute force attack detected
+2026-05-08 10:10:05 INFO Backup process started
+2026-05-08 10:10:25 ERROR Backup failed due to network error
+2026-05-08 10:10:40 INFO Backup retry scheduled
+2026-05-08 10:11:00 INFO Service restart initiated
+2026-05-08 10:11:15 INFO Service restarted successfully
+2026-05-08 10:11:30 ERROR Unable to resolve DNS for api.service.local
+2026-05-08 10:11:45 WARNING DNS fallback triggered
+2026-05-08 10:12:00 CRITICAL Database corruption detected
+2026-05-08 10:12:20 ERROR Recovery process failed
+2026-05-08 10:12:35 CRITICAL System shutdown initiated
+2026-05-08 10:13:00 INFO System reboot started
+2026-05-08 10:13:20 INFO System reboot completed

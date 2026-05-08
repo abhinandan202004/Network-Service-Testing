@@ -1,0 +1,9 @@
+{
+  "targets": [
+    {
+      "host": "8.8.8.8",
+      "port": 53,
+      "api": "https://jsonplaceholder.typicode.com/posts/1"
+    }
+  ]
+}

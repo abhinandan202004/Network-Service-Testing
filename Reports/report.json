@@ -1,0 +1,24 @@
+[
+    {
+        "host": "8.8.8.8",
+        "ping": true,
+        "port_open": true,
+        "api_test": {
+            "status_code": 200,
+            "success": true
+        },
+        "log_errors": [
+            "2026-05-08 10:06:30 ERROR Failed to connect to Redis cache",
+            "2026-05-08 10:07:35 ERROR File write failed due to insufficient space",
+            "2026-05-08 10:07:50 CRITICAL System entering read-only mode",
+            "2026-05-08 10:08:25 ERROR Packet drop detected on eth0",
+            "2026-05-08 10:09:07 ERROR Authentication service timeout",
+            "2026-05-08 10:09:45 CRITICAL Possible brute force attack detected",
+            "2026-05-08 10:10:25 ERROR Backup failed due to network error",
+            "2026-05-08 10:11:30 ERROR Unable to resolve DNS for api.service.local",
+            "2026-05-08 10:12:00 CRITICAL Database corruption detected",
+            "2026-05-08 10:12:20 ERROR Recovery process failed",
+            "2026-05-08 10:12:35 CRITICAL System shutdown initiated"
+        ]
+    }
+]
