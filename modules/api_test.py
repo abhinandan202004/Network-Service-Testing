@@ -2,7 +2,7 @@
 
 import requests
 
-def test_api(url):
+def call_api(url):
     try:
         response = requests.get(url, timeout=3)
 
@@ -10,7 +10,7 @@ def test_api(url):
             "status_code": response.status_code,
             "success": response.status_code == 200
         }
-    except:
+    except Exception:
         return {
             "status_code": None,
             "success": False

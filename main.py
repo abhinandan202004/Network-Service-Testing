@@ -4,26 +4,25 @@ from modules.api_test import test_api
 from modules.log_analyzer import analyze_logs
 from modules.reporter import generate_report
 
-with open("config/targets.json") as f:
-    config = json.load(f)
+def run_tests(config_path, log_path, report_path):
+    with open(config_path) as f:
+        config = json.load(f)
 
-results = []
+    results = []
 
-for target in config["targets"]:
-    host = target["host"]
-    port = target["port"]
-    api = target["api"]
+    for target in config["targets"]:
+        result = {
+            "host": target["host"],
+            "ping": ping_host(target["host"]),
+            "port_open": check_port(target["host"], target["port"]),
+            "api_test": test_api(target["api"]),
+            "log_errors": analyze_logs(log_path)
+        }
 
-    result = {
-        "host": host,
-        "ping": ping_host(host),
-        "port_open": check_port(host, port),
-        "api_test": test_api(api),
-        "log_errors": analyze_logs("logs/system.log")
-    }
+        results.append(result)
 
-    results.append(result)
+    generate_report(results, report_path)
+    print("Testing completed.")
 
-generate_report(results, "reports/report.json")
-
-print("Testing completed.")
+if __name__ == "__main__":
+    run_tests("config/targets.json", "logs/system.log", "reports/report.json")
